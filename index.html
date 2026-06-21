@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SpeakPro Kerala IELTS A1</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <div class="brand">SpeakPro Kerala</div>
+      <button id="resetBtn" class="ghost">Reset progress</button>
+    </nav>
+    <section class="hero-grid">
+      <div>
+        <p class="eyebrow">Malayalam speakers → professional English</p>
+        <h1>IELTS learning that feels like a stage, not a burden.</h1>
+        <p class="lead">Start from A1 English, practise the four IELTS skills, speak with confidence, and learn formal words, idioms, presentations, and accent improvement.</p>
+        <div class="cta-row">
+          <a href="#modules" class="primary">Start today</a>
+          <a href="#speaking" class="secondary">Try accent coach</a>
+        </div>
+      </div>
+      <div class="score-card">
+        <h2>Your Journey</h2>
+        <div class="ring"><span id="overallScore">0%</span></div>
+        <p>Complete micro-lessons, speaking missions, listening games, and conference tasks.</p>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section" id="modules">
+      <p class="eyebrow">Four IELTS modules</p>
+      <h2>Learn like a professional communicator</h2>
+      <div class="cards" id="moduleCards"></div>
+    </section>
+
+    <section class="section split" id="speaking">
+      <div>
+        <p class="eyebrow">Speaking + accent coach</p>
+        <h2>Introduce yourself professionally</h2>
+        <p>Read, listen, speak, and get instant feedback. The app compares your speech with the target sentence and gives tips for clarity, rhythm, confidence, and common Kerala/Malayalam speaker challenges.</p>
+        <div class="lesson-box">
+          <label for="missionSelect">Choose speaking mission</label>
+          <select id="missionSelect"></select>
+          <div class="target" id="targetText"></div>
+          <div class="translation" id="translationText"></div>
+          <div class="button-row">
+            <button id="listenBtn">🔊 Listen</button>
+            <button id="recordBtn">🎙 Start speaking</button>
+          </div>
+          <p class="status" id="speechStatus">Use Chrome/Edge and allow microphone access.</p>
+        </div>
+      </div>
+      <aside class="feedback-panel">
+        <h3>Speech feedback</h3>
+        <div id="transcriptBox" class="transcript">Your transcript will appear here.</div>
+        <div id="feedbackBox" class="feedback-list"></div>
+      </aside>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">Formal English transformer</p>
+      <h2>Change regular English into professional English</h2>
+      <div class="transformer">
+        <textarea id="informalInput" placeholder="Type a simple sentence, e.g. I want to tell about my village."></textarea>
+        <button id="transformBtn">Make it professional</button>
+        <div id="formalOutput" class="formal-output">Professional version will appear here.</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">Listening lab</p>
+      <h2>Listen, choose, repeat</h2>
+      <div class="quiz" id="listeningQuiz"></div>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">Conference mode</p>
+      <h2>From self-introduction to crowd presentation</h2>
+      <div class="timeline" id="conferenceTimeline"></div>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">Idiom gym</p>
+      <h2>Use idioms naturally, not randomly</h2>
+      <div class="idioms" id="idiomGrid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Prototype for A1 IELTS learners in Kerala. Speech recognition depends on browser support.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
